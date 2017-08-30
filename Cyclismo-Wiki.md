@@ -19,3 +19,24 @@ Execution failed for task ':Cyclismo:Cyclismo:lint'.
 In ~/.gradle/gradle.properties:
 
 ```org.gradle.jvmargs=-Xmx1536M```
+
+Subtrees
+--------
+
+- Add the appropriate remote:
+
+```
+git remote add fluxutils git@github.com:fluxoid-org/FluxUtils.git
+```
+
+- pull:
+
+```
+git subtree pull --squash -P Cyclismo/libs/FluxUtils fluxutils master
+```
+
+- push:
+
+```
+git subtree push -P Cyclismo/libs/FluxUtils fluxutils remote_branch
+```
