@@ -1,5 +1,7 @@
 # Development
 
+A collection of hastily concocted notes which may be relevant to development.
+
 ## Wireless debug
 
 Useful when you want to develop with a USB OTG cable + ANT stick connected.
