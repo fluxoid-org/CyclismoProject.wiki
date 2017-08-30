@@ -7,8 +7,13 @@ Useful when you want to develop with a USB OTG cable + ANT stick connected.
 1. Enable ADB over network in developer options
 2. Run ```adb connect host:port``` on host
 
-## Out of memory during gradle build
+## GC overhead limit exceeded during gradle build
 
-in ~/.gradle/gradle.properties:
+```* What went wrong:
+Execution failed for task ':Cyclismo:Cyclismo:lint'.
+> GC overhead limit exceeded
+```
 
-org.gradle.jvmargs=-Xmx1536M
+In ~/.gradle/gradle.properties:
+
+```org.gradle.jvmargs=-Xmx1536M```
