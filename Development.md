@@ -1,5 +1,3 @@
-# Development
-
 A collection of hastily concocted notes which may be relevant to development.
 
 ## Pushing a GPX file to the Android Emulator
