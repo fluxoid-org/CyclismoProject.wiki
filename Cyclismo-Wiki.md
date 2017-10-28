@@ -2,6 +2,14 @@
 
 A collection of hastily concocted notes which may be relevant to development.
 
+## Pushing a GPX file to the Android Emulator
+
+1. Check an SD card is configured in AVD devices (should be by default)
+2. Remount root as r/w: ```mount -o rw,remount rootfs /```
+3. From the host push the GPX file across: ```adb push Examples/gpx/Dutchland.gpx /sdcard/```
+
+It should then be possible to import the GPX file in Cyclismo.
+
 ## Wireless debug
 
 Useful when you want to develop with a USB OTG cable + ANT stick connected.
