@@ -1,3 +1,5 @@
+Side shot of the main PCB. I didn't want to remove this due to all the thermal coupling underneath. Note the thermistor.
+
 [[File:IMG_20121026_120011.jpg|500px|fig:IMG_20121026_120011.jpg]]<br />
 [[File:IMG_20121026_115800.jpg|500px|fig:IMG_20121026_115800.jpg]]<br />
 [[File:IMG_20121026_115656.jpg|500px|fig:IMG_20121026_115656.jpg]]<br />
