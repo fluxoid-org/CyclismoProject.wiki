@@ -6,6 +6,8 @@
 
 [[Tacx_Vortex|Tacx Vortex]]
 
+[[Tacx_Blacktrack_steering_frame|Tacx Blacktrack steering frame]]
+
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
 == Getting started ==
