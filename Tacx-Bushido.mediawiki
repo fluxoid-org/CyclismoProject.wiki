@@ -2,3 +2,5 @@
 
 [[Tacx_Bushido_Headunit_protocol|Tacx Bushido Headunit protocol]]
 
+[[Tacx_Bushido_Brake_protocol|Tacx Bushido Brake protocol]]
+
