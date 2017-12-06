@@ -33,6 +33,8 @@ II = Pedalling force balance* (Range 0-100)<br />
 '''
 
 LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
+Injecting 255 for all packets has no obvious effect on computer
+
 '''0x10 00 00 NN MM 00 00 00<br />
 '''
 
