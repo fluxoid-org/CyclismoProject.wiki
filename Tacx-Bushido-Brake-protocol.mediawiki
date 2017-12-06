@@ -4,7 +4,17 @@
 * Speed is calculated from a power model on the head-unit
 * Is there a gravitational correction from rider mass? Probably...
 
-== Brake data ==
+== Data transmitted to the brake ==
+
+0x01 AA BB 00 00 00 00 00 00
+
+AA = Course brake resistance level, range: 0x00 &gt; 0x0c (0-12), 0xFF &gt; OxFE. BB = Fine brake resistance level (0x00 &gt; 0xFF)
+
+For example, when the gradient is negative, the course resistance will be set around 0xFF to 0xFE for minimal resistance (level -1 or -2). When the gradient is extremely steep, or the speed is very high the course resistance will be at level 12.
+
+It is likely that for each slope level there will be a power vs brake resistance curve, and that the virtual flywheel effect is implemented by dropping the resistance set here when coasting.
+
+== Data transmitted from the brake ==
 
 Data packets sent from brake to head unit:<br />
 '''0x01 AA AA BB BB CC CC 00<br />
