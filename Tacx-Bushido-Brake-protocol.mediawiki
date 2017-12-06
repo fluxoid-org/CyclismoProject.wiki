@@ -94,3 +94,5 @@ below speed? -&gt; calibration value? -&gt; ??
 
 2358 after 2203000c00000000
 
+2343 after 080000000d000000
+
