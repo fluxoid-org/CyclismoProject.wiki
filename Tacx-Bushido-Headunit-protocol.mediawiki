@@ -59,8 +59,9 @@ Tests for the above (repeats colon separated, non consistent values comma separa
 
 left button : 0.5s : 0.5s<br />
 ok button: 0.125s, 0.5s, 0.25s : 0.5s<br />
-pause state: no buttons presses transmitted start cycling state: no button presses transmitted mid cycle state : button presses are transmitted
-
+pause state: no buttons presses transmitted<br />
+start cycling state: no button presses transmitted<br />
+mid cycle state : button presses are transmitted<br />
 Conclusion: Think the inconsistency arises from the button briefly losing contact. When contact is remade it still tramsits last duration flag.
 
 == Psuedocode ==
