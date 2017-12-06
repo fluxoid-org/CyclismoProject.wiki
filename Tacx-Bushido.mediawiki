@@ -1,4 +1,4 @@
 '''Tacx Bushido categories'''
 
-[[Headunit_protocol|Headunit protocol]]
+[[Tacx_Bushido_Headunit_protocol|Tacx Bushido Headunit protocol]]
 
