@@ -19,9 +19,9 @@ FFFF = ?<br />
 GGGG = ?<br />
 HH = Brake voltage?<br />
 II = Pedalling force balance?<br />
-'''0x08000000LL000000<br />
+'''0x0800LLLLLL000000<br />
 '''
 
-LL = Some sort of counter, seems to wrap at 255? Resets when pedalling stopped?<br />
+LL = Some sort of counter, resets when pedalling stopped<br />
 
 
