@@ -4,7 +4,7 @@
 * Speed is calculated from a power model on the head-unit
 * Is there a gravitational correction from rider mass? Probably...
 
-== Data transmitted to the brake ==
+== Data transmitted to the brake from the head unit ==
 
 '''0x01 AA BB 00 00 00 00 00 00'''
 
