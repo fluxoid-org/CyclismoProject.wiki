@@ -14,6 +14,8 @@ For example, when the gradient is negative, the course resistance will be set ar
 
 It is likely that for each slope level there will be a power vs brake resistance curve, and that the virtual flywheel effect is implemented by dropping the resistance set here when coasting.
 
+The riders weight is probably used only in the speed calculated from the riders power output.
+
 == Data transmitted from the brake to the heat unit ==
 
 Data packets sent from brake to head unit:<br />
