@@ -26,9 +26,13 @@ It is likely that for each slope level there will be a power vs brake resistance
 
 The riders weight is probably used only in the speed calculated from the riders power output.
 
-== Data transmitted from the brake to the heat unit ==
+== Data transmitted from the brake to the head unit ==
 
-Data packets sent from brake to head unit:<br />
+'''0xad 02 00 XX XX XX 00 00<br />
+'''
+
+Brake software version, as displayed directly in hex on head unit information screen.
+
 '''0x01 AA AA BB BB CC CC 00<br />
 '''
 
