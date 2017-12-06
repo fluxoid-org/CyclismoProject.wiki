@@ -1,3 +1,9 @@
+== Brake function ==
+
+* Brake transmits power, cadence, and pedalling balance to head unit along with some other unknown quantities
+* Speed is calculated from a power model on the head-unit
+* Is there a gravitational correction from rider mass? Probably...
+
 == Brake data ==
 
 Data packets sent from brake to head unit:<br />
