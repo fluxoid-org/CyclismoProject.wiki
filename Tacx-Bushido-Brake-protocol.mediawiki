@@ -22,6 +22,6 @@ II = Pedalling force balance?<br />
 '''0x0800LLLLLL000000<br />
 '''
 
-LL = Some sort of counter, resets when pedalling stopped<br />
+LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
 
 
