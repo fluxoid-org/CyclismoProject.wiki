@@ -1,0 +1,7 @@
+'''Brake:'''
+
+Message period: 4096 (8.00Hz)<br />
+Frequency: 72 (2472mhz)<br />
+Device type: 0x3d<br />
+
+
