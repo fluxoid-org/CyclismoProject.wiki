@@ -16,7 +16,7 @@ FFFF = ?<br />
 '''0x02GGGGHHII000000<br />
 '''
 
-GGGG = ?<br />
+GGGG = Unknown* Doesn't affect OSD<br />
 HH = Cadence*<br />
 II = Pedalling force balance* (Range 0-100)<br />
 '''0x0800LLLLLL000000<br />
