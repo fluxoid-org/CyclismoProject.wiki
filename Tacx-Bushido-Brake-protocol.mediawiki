@@ -15,6 +15,8 @@ NOTES: Are these left / right, averaged/corrected power output?
 DD = Cadence? Replaced with 100 in log 7, no difference observed, possibly low power<br />
 EEEE = ?<br />
 FFFF = ?<br />
+Injecting 255 for all packets has no obvious effect on computer
+
 '''0x02 GG GG HH II 00 00 00<br />
 '''
 
