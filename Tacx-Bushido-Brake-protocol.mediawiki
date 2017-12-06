@@ -6,9 +6,13 @@
 
 == System overview ==
 
-1. Rider pedals 2. Power and actual wheel speed sent from brake to head unit 3. Estimated speed calculated from power/slope and displayed on head unit 4. Head unit adjusts brake power so that the actual speed is ~ estimated speed 5. Distance travelled is calculated from the actual wheel speed, and not the estimated speed. This is why it matches so well with that measured by an external bike computer.
+1. Rider pedals<br />
+2. Power and actual wheel speed sent from brake to head unit<br />
+3. Estimated speed calculated from power/slope and displayed on head unit<br />
+4. Head unit adjusts brake power so that the actual speed is ~ estimated speed, probably with a PID loop<br />
+5. Distance travelled is calculated from the actual wheel speed, and not the estimated speed. This is why it matches so well with that measured by an external bike computer.<br />
+The above tested by spoofing a high actual wheel speed, and a low power, resulting in a 0x 01 56 XX. What is mode 56? Also observed 57. We have 12 to -2 at normal speeds.<br />
 
-The above tested by spoofing a high actual wheel speed, and a low power, resulting in a 0x 01 56 XX. What is mode 56? Also observed 57. We have 12 to -2 at normal speeds.
 
 == Data transmitted to the brake from the head unit ==
 
