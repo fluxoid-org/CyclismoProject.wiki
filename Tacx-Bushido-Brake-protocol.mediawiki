@@ -6,7 +6,7 @@
 
 == Data transmitted to the brake ==
 
-0x01 AA BB 00 00 00 00 00 00
+'''0x01 AA BB 00 00 00 00 00 00'''
 
 AA = Course brake resistance level, range: 0x00 &gt; 0x0c (0-12), 0xFF &gt; OxFE. BB = Fine brake resistance level (0x00 &gt; 0xFF)
 
