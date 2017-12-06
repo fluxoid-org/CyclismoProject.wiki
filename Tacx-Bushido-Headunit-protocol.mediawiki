@@ -43,10 +43,10 @@ Rx: 0xAD01020a00000a02 Data acquisition (mode 2)<br />
 Rx: 0xAD01030a00000a02 Paused (mode 3)<br />
 NOTE: It has also been reported from a different head unit that the following is sent:
 
-Rx: 0xad0103xc000001e9 Paused<br />
-Rx: 0xad0100xc000001e9 Computer idle<br />
-Rx: 0xad0104xc000001e9 Connected to PC<br />
-The meaning of bytes 4-8 appear is currently unknown. Could they be a device specific signature?
+Rx: 0xad01030c000001e9 Paused<br />
+Rx: 0xad01000c000001e9 Computer idle<br />
+Rx: 0xad01040c000001e9 Connected to PC<br />
+The meaning of bytes 4-6 appear is currently unknown but could be related to the serial number. Bytes 7 and 8 are the last two (least signifcant) bytes of the headunit's serial number. The a0 (10) could be the 10 in in 2010 (the production date), a ten that appears in the serial number (unlikely? do all serials start with 82100?), part of a larger number (although no obvious matches as 2/3 byte number), something else device specific?
 
 '''Data sent when in mode 0x20:'''<br />
 Rx: 0xDD01SSSSPPPPCCUU S = Speed (kmph) * 10, Power (W), C = Cadence (RPM)<br />
