@@ -8,8 +8,8 @@
 
 '''0x01 AA BB 00 00 00 00 00 00'''
 
-AA = Course brake resistance level, range: 0x00 &gt; 0x0c (0-12), 0xFF &gt; OxFE. BB = Fine brake resistance level (0x00 &gt; 0xFF)
-
+AA = Course brake resistance level, range: 0x00 &gt; 0x0c (0-12), 0xFF &gt; OxFE.<br />
+BB = Fine brake resistance level (0x00 &gt; 0xFF)<br />
 For example, when the gradient is negative, the course resistance will be set around 0xFF to 0xFE for minimal resistance (level -1 or -2). When the gradient is extremely steep, or the speed is very high the course resistance will be at level 12.
 
 It is likely that for each slope level there will be a power vs brake resistance curve, and that the virtual flywheel effect is implemented by dropping the resistance set here when coasting.
