@@ -17,13 +17,15 @@ FFFF = ?<br />
 '''
 
 GGGG = ?<br />
-HH = Brake voltage?<br />
+HH = Cadence*<br />
 II = Pedalling force balance?<br />
 '''0x0800LLLLLL000000<br />
 '''
 
 LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
 
+
+* = Verified with packet manipulation
 
 '''injector rules '''
 
