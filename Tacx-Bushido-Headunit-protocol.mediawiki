@@ -11,7 +11,7 @@ Tx: 0xAC11000000000000 Appears to preconfigure the configure Bushido headunit??<
 Rx: 0xAD12 ???<br />
 '''Initialise PC connection: '''<br />
 Tx: 0xAC03040000000000 Initialise PC connection (mode 4)<br />
-Tx: 0xAC03010000000000 Switch to pre-cycling mode?<br />
+Tx: 0xAC03010000000000 Switch to pre-cycling mode? Without setting this display gets corrupted by a white box<br />
 Tx: 0xAC03020000000000 Switch from pause to acquisition mode<br />
 Tx: 0xAC03030000000000 Pause and display &quot;start cycling&quot; on the head unit<br />
 '''Initialise cycling session: '''<br />
