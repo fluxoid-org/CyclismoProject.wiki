@@ -20,13 +20,14 @@ Tx: 0xDC01050700500000 Sent in slope / distance, slope / time, distance / watts 
 Tx: 0xDC02009900000000<br />
 '''Slope / time, slope distance mode:'''<br />
 Tx: 0xDC0A000000000000 Start slope / time course? (Seen only once)<br />
-Tx: 0xDC010000004d0000 Set no slope on the brake<br />
-Tx: 0xDC0100ZZXX4d0000 Set slope on the brake<br />
+Tx: 0xDC01000000WW0000 Set no slope on the brake<br />
+Tx: 0xDC0100ZZXXWW0000 Set slope on the brake<br />
 NOTE: Brake is unaware of distance / time limit which is controlled in the PC software.
 
 '''Slope settings: '''<br />
 ZZXX = signed 16bit [msb-lsb]. If ZZ = 00 then: SLOPE = XX/10<br />
 If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
+WW = User weight = 0x50 = 80kg<br />
 '''Distance / power, distance / heart rate mode:'''<br />
 Tx: 0xDC0101PPPPWW0000<br />
 PPPP = Target power (10-990W)<br />
