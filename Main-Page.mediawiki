@@ -1,4 +1,4 @@
-'''MediaWiki has been successfully installed.'''
+'''Welcome to the Cowboy Coders Test bed wiki'''
 
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
