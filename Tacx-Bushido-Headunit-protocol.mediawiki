@@ -68,8 +68,8 @@ terminate_connection = ant.broadcastMessage([0xac, 0x03,...])
 
 // messages received
 headunit_paused = ant.broadcastMessage([0xad , 0x01 , 0x03 , 0x0a , 0x00 , 0x00, 0x0a, 0x02])
-datarx1 = ant.broadcastMessage([0xdd,0xd01,...])
-datarx2 = ant.broadcastMessage([0xdd,0xd02,...])
+datarx1 = ant.broadcastMessage([0xdd,0x01,...])
+datarx2 = ant.broadcastMessage([0xdd,0x02,...])
 request_data = ant.broadcastMessage([[0xad , 0x01 , 0x02,..])
 up_button_pressed = ant.AcknowldegedMessage([0xdd, 0x10, 0x02,...])
 down_button_pressed = ant.AcknowldegedMessage([0xdd, 0x10, 0x04,...])
