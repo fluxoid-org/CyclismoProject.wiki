@@ -25,9 +25,26 @@ II = Pedalling force balance* (Range 0-100)<br />
 '''
 
 LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
+'''0x10 00 00 NN MM 00 00 00<br />
+'''
+
+MM = Brake temperature? Injecting 255 doesn't create over temp???<br />
+NN = Injecting:<br />
 
 
-* = Verified with packet manipulation
+* 0 &gt;&gt; Normal operation 1.3<br />
+
+* 5 &gt;&gt; Temperature too hot, STOP<br />
+
+* 9, 10, 11, 15 &gt;&gt; Overvoltage STOP! 3.1<br />
+
+* 16, 17, 19, 20 &gt;&gt; Current limited brake 2.1<br />
+
+* 255 &gt;&gt; Speed warning 4.1<br />
+
+
+* = Verified with packet manipulation<br />
+
 
 == Injector rules ==
 
