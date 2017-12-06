@@ -1,12 +1,6 @@
 '''Welcome to the Cowboy Coders Test bed wiki'''
 
-[[Tacx_Bushido|Tacx Bushido]]
-
-[[Tacx_Genius|Tacx Genius]]
-
-[[Tacx_Vortex|Tacx Vortex]]
-
-[[Tacx_Blacktrack_steering_frame|Tacx Blacktrack steering frame]]
+[[Tacx_Products|Tacx Products]]
 
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
