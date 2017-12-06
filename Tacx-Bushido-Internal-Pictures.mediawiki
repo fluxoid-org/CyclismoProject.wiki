@@ -4,6 +4,8 @@ Side shot of the main brake PCB. I didn't want to remove this due to all the the
 Main PCB top view (picture needs improving). You can see the NRF wireless chip in the top right corner. The MCU is an NXP LPC2364FBD100 (ARM7 / 128 kB flash). You can see an EEPROM to the right of it, possibly used for storing calibration data and the device serial number?
 
 [[File:IMG_20121026_115800.jpg|500px|fig:IMG_20121026_115800.jpg]]<br />
+The flywheel
+
 [[File:IMG_20121026_115656.jpg|500px|fig:IMG_20121026_115656.jpg]]<br />
 [[File:IMG_20121026_115611.jpg|500px|fig:IMG_20121026_115611.jpg]]<br />
 Looks like a permanent magnet 3 phase alternator. No labelling, looks like it might be custom designed?
