@@ -26,7 +26,7 @@ Tx: 0xDC0100ZZXX4d0000 Set slope on the brake<br />
 If ZZ = 00 then: SLOPE = XX/10<br />
 If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
 '''Distance / power mode:'''<br />
-Tx: 0xDC0105PPPP500000
+Tx: 0xDC0101PPPP500000
 
 PPPP = Target power (10-990W)
 
