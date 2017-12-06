@@ -23,7 +23,7 @@ Tx: 0xDC010000004d0000 Set no slope on the brake<br />
 Tx: 0xDC0100ZZXX4d0000 Set slope on the brake<br />
 '''Slope settings: '''<br />
 If ZZ = 00 then: SLOPE = XX/10<br />
-If ZZ = FF then: SLOPE = (XX-255)/10<br />
+If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
 '''During cycling session: '''<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
 '''Mode data sent from the head unit: '''<br />
