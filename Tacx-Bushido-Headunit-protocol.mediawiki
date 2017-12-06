@@ -36,11 +36,17 @@ NOTE: Constant heart rate mode sends the same packets as constant power mode. Ca
 '''During cycling session: '''<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
 '''Mode data sent from the head unit: '''<br />
-Rx: 00AD01000a00000a02 Computer Idle, not connected to PC (mode 0x00)<br />
-Rx: 00AD01040a00000a02 Connected to PC (mode 4)<br />
-Rx: 00AD01010a00000a02 Pre cycling? (mode 1)<br />
-Rx: 00AD01020a00000a02 Data acquisition (mode 2)<br />
-Rx: 00AD01030a00000a02 Paused (mode 3)<br />
+Rx: 0xAD01000a00000a02 Computer Idle, not connected to PC (mode 0x00)<br />
+Rx: 0xAD01040a00000a02 Connected to PC (mode 4)<br />
+Rx: 0xAD01010a00000a02 Pre cycling? (mode 1)<br />
+Rx: 0xAD01020a00000a02 Data acquisition (mode 2)<br />
+Rx: 0xAD01030a00000a02 Paused (mode 3)<br />
+NOTE: It has also been reported from a different head unit that the following is sent:
+
+Rx: 0xad0103xc000001e9 Rx: 0xad0100xc000001e9 Rx: 0xad0104xc000001e9
+
+The meaning of bytes 4-8 appear is currently unknown.
+
 '''Data sent when in mode 0x20:'''<br />
 Rx: 0xDD01SSSSPPPPCCUU S = Speed (kmph) * 10, Power (W), C = Cadence (RPM)<br />
 Rx: 0xDD02DDDDDDDDHHUU D = Distance (m), H = Heart Rate (bpm)<br />
