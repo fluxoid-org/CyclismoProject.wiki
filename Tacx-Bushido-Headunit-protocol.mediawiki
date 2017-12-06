@@ -34,7 +34,7 @@ Rx: 00AD01030a00000a02 Paused (mode 0x30)<br />
 '''Data sent when in mode 0x20:'''<br />
 Rx: 0xDD01SSSSPPPPCCUU S = Speed (kmph) * 10, Power (W), C = Cadence (RPM)<br />
 Rx: 0xDD02DDDDDDDDHHUU D = Distance (m), H = Heart Rate (bpm)<br />
-Rx: 00DD030000TT000000 T = Brake temperature (degrees C)?<br />
+Rx: 0xDD030000TT000000 T = Brake temperature (degrees C)?<br />
 '''Data sent in response to button presses:'''<br />
 Rx: 0xDD10010000000000 Left<br />
 Rx: 0xDD10020000000000 Up<br />
