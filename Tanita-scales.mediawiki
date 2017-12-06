@@ -1,8 +1,8 @@
-'''Tanita bc-1000'''
+=== Tanita bc-1000 ===
+
+==== Settings: ====
 
 * Uses ANT+ network key
-
-* Settings:
 
 int SCALES_CHANNEL_PERIOD = 8192;
 
