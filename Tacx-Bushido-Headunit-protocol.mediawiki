@@ -57,7 +57,9 @@ Rx: 0xDD10c40000000000 c4= long press + button 4 (2.5 second hold)<br />
 Note: It will send the intermediate button press states multiple times (~ every 0.5 seconds), a short press is only sent once. This seems to vary based on: button being pressed?.<br />
 Tests for the above (repeats colon separated, non consistent values comma separated):
 
-left button : 0.5s : ok button: 0.125s, 0.5s, 0.25s :
+left button : 0.5s :<br />
+ok button: 0.125s, 0.5s, 0.25s :<br />
+
 
 <br />
 == Psuedocode ==
