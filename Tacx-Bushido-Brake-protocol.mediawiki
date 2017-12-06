@@ -29,7 +29,8 @@ LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...
 
 '''injector rules '''
 
-format matcher : injection ('*' is a wildcard to either leave alone or match all)
+format<br />
+matcher : injection ('*' is a wildcard to either leave alone or match all)
 
 ([0x02],['*','*','*',65,'*','*','*','*']) - cadence = 65
 
