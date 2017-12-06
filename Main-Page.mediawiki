@@ -1,8 +1,6 @@
 '''Welcome to the Cowboy Coders Test bed wiki'''
 
-[[Tacx_Products|Tacx Products]]
-
-[[Tanita_scales|Tanita scales]]
+[[Tacx_Products|Tacx Products]] [[Tanita_scales|Tanita scales]]
 
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
