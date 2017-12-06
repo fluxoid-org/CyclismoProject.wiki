@@ -18,7 +18,7 @@ FFFF = ?<br />
 
 GGGG = ?<br />
 HH = Cadence*<br />
-II = Pedalling force balance?<br />
+II = Pedalling force balance* (Range 0-100)<br />
 '''0x0800LLLLLL000000<br />
 '''
 
