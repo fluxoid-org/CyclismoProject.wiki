@@ -1,3 +1,5 @@
+== Brake data ==
+
 Data packets sent from brake to head unit:<br />
 '''0x01AAAABBBBCCCC00<br />
 '''
@@ -37,4 +39,10 @@ matcher : injection ('*' is a wildcard to either leave alone or match all)
 ''' rules '''
 
 ([0x02],['*','*','*',65,'*','*','*','*']) - cadence = 65
+
+== Example Brake data ==
+
+=
+
+[[File:stats.jpg|frame|none|alt=stats.jpg|caption stats.jpg]]
 
