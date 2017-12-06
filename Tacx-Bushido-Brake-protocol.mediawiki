@@ -1,0 +1,8 @@
+'''Key:'''
+
+Tx = Transmitted from PC<br />
+Rx = Received from Bushido head unit<br />
+'''Sent prior to PC connection in sequence not required for data acquisition'''<br />
+Tx: 0xAC02000000000000<br />
+
+
