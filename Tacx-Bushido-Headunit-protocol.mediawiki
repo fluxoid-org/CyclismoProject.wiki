@@ -54,14 +54,14 @@ Rx: 0xDD10050000000000 Down<br />
 Rx: 0xDD10840000000000 84= medium long press + button 4 (0.5 second hold)<br />
 Rx: 0xDD10c40000000000 c4= long press + button 4 (2.5 second hold)<br />
 <br />
-Note: It will send the intermediate button press states multiple times (~ every 0.5 seconds), a short press is only sent once. This seems to vary based on: button being pressed?.<br />
+Note: It will send the intermediate button press states multiple times (~ every 0.5 seconds), a short press is only sent once. This seems to vary based on: button being pressed? state of device (start cycling flag etc)?<br />
 Tests for the above (repeats colon separated, non consistent values comma separated):
 
-left button : 0.5s :<br />
-ok button: 0.125s, 0.5s, 0.25s :<br />
-
-
+left button : 0.5s : 0.5s<br />
+ok button: 0.125s, 0.5s, 0.25s : 0.5s<br />
 <br />
+
+
 == Psuedocode ==
 
 <pre>Some dodgy psuedocode:
