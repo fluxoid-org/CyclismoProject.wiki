@@ -1,7 +1,12 @@
-'''Headunit:'''
+'''Brake:'''
 
 Message period: 4096 (8.00Hz)<br />
 Frequency: 60 (2460mhz)<br />
 Device type: 0xd3<br />
+'''Headunit'''
+
+Message period: 4096 (8.00Hz)<br />
+Frequency: 60 (2460mhz)<br />
+Device type: 0xd5<br />
 
 
