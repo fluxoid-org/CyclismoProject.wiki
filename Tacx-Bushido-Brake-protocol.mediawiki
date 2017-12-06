@@ -10,7 +10,7 @@ NOTES: Are these left / right, averaged/corrected power output?
 '''0x0400DDEEEEFFFF00<br />
 '''
 
-DD = Cadence?<br />
+DD = Cadence? Replaced with 100 in log 7, no difference observed, possibly low power<br />
 EEEE = ?<br />
 FFFF = ?<br />
 '''0x02GGGGHHII000000<br />
