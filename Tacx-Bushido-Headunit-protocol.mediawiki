@@ -1,10 +1,10 @@
 '''Key:'''
 
-Tx = Transmitted from PC<br />
-Rx = Received from Bushido head unit<br />
+Tx = Transmitted from PC, message seems to start with 0xXC i.e. 0xAC, 0xDC<br />
+Rx = Received from Bushido head unit, message seems to start with 0xXD i.e. 0xAD, 0xDD<br />
 '''Sent prior to PC connection in sequence not required for data acquisition'''<br />
-Tx: 0xAC02000000000000 Doesn't seem to do anything?<br />
-Rx: 0xAD02000500040102 In response to above<br />
+Tx: 0xAC02000000000000 Request version no.?<br />
+Rx: 0xAD02000500040102 Version number of the headunit 0xAD02MMmmbbbbxx (in this case 0.5.4) xx=?<br />
 Tx: 0xAC12000000000000 Doesn't seem to do anything??<br />
 Rx: 00AD12000000000000 In response to above<br />
 Tx: 0xAC11000000000000 Doesn't seem to do anything?<br />
@@ -25,11 +25,13 @@ Tx: 0xDC0100ZZXX4d0000 Set slope on the brake<br />
 NOTE: Brake is unaware of distance / time limit which is controlled in the PC software.
 
 '''Slope settings: '''<br />
-If ZZ = 00 then: SLOPE = XX/10<br />
+ZZXX = signed 16bit [msb-lsb]. If ZZ = 00 then: SLOPE = XX/10<br />
 If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
 '''Distance / power, distance / heart rate mode:'''<br />
-Tx: 0xDC0101PPPP500000<br />
+Tx: 0xDC0101PPPPWW0000<br />
 PPPP = Target power (10-990W)<br />
+WW = User weight = 0x50 = 80kg
+
 NOTE: Constant heart rate mode sends the same packets as constant power mode. Calculation to achieve a constant heart rate must be done in the PC software, even though the head unit can also do it.<br />
 '''During cycling session: '''<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
@@ -49,8 +51,8 @@ Rx: 0xDD10020000000000 Up<br />
 Rx: 0xDD10030000000000 OK<br />
 Rx: 0xDD10040000000000 Right<br />
 Rx: 0xDD10050000000000 Down<br />
-Rx: 0xDD10c40000000000 Logged, but unknown, Undervoltage?<br />
-Rx: 0xDD10840000000000 Logged, but unknown<br />
+Rx: 0xDD10840000000000 84= medium long press + button 4<br />
+Rx: 0xDD10c40000000000 c4= long press + button 4<br />
 
 
 == Psuedocode ==
