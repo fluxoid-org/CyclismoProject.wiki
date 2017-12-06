@@ -84,17 +84,16 @@ slope = 0
 while(course not completed) {
     if (ant message recieved) {
         if message == headunit_paused then transmit resume until TX SUCCESS
-        elseif (message == datarx1 or message == datarx2) then decode_and_log_data()
-        elseif message == request_data {
+            elseif (message == datarx1 or message == datarx2) then decode_and_log_data()
+            elseif message == request_data {
             insert_slope_into_datatx1()
             transmit datatx1 until TX SUCCESS
             transmit datatx2 until TX SUCCESS
-        }
-        //button presses                
-        elseif message == up_button_pressed then slope += 1
-        elseif message == down_button_pressed then slope-=1
-        
-    
+            }
+            //button presses                
+            elseif message == up_button_pressed then slope += 1
+            elseif message == down_button_pressed then slope-=1
+            
     }
 } 
 
