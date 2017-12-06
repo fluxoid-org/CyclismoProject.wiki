@@ -51,8 +51,8 @@ Rx: 0xDD10020000000000 Up<br />
 Rx: 0xDD10030000000000 OK<br />
 Rx: 0xDD10040000000000 Right<br />
 Rx: 0xDD10050000000000 Down<br />
-Rx: 0xDD10840000000000 84= medium long press + button 4 (1 second hold)<br />
-Rx: 0xDD10c40000000000 c4= long press + button 4 (3 second hold)<br />
+Rx: 0xDD10840000000000 84= medium long press + button 4 (0.5 second hold)<br />
+Rx: 0xDD10c40000000000 c4= long press + button 4 (2.5 second hold)<br />
 <br />
 Note: It will send the intermediate button press states multiple times (every 0.25 seconds) : wait 0.25 seconds to see if you receive another button press before processing<br />
 == Psuedocode ==
