@@ -2,9 +2,9 @@ Data packets sent from brake to head unit:<br />
 '''0x01AAAABBBBCCCC00<br />
 '''
 
-AAAA = ?<br />
-BBBB = ?<br />
-CCCC = ?<br />
+AAAA = Not affected by manipulating B, L/R force?*<br />
+BBBB = POWER*<br />
+CCCC = Not affected by manipulating B, L/R force?*<br />
 NOTES: Are these left / right, averaged/corrected power output?
 
 '''0x0400DDEEEEFFFF00<br />
