@@ -48,7 +48,7 @@ Rx: 0xDD10020000000000 Up<br />
 Rx: 0xDD10030000000000 OK<br />
 Rx: 0xDD10040000000000 Right<br />
 Rx: 0xDD10050000000000 Down<br />
-Rx: 0xDD10c40000000000 Logged, but unknown<br />
+Rx: 0xDD10c40000000000 Logged, but unknown, Undervoltage?<br />
 Rx: 0xDD10840000000000 Logged, but unknown<br />
 
 
