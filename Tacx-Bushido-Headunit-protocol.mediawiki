@@ -10,10 +10,10 @@ Rx: 00AD12000000000000<br />
 Tx: 0xAC11000000000000 Appears to preconfigure the configure Bushido headunit??<br />
 Rx: 0xAD12 ???<br />
 '''Initialise PC connection: '''<br />
-Tx: 0xAC03040000000000 Initialise PC connection (mode 40)<br />
+Tx: 0xAC03040000000000 Initialise PC connection (mode 4)<br />
 Tx: 0xAC03010000000000 Switch to pre-cycling mode?<br />
 Tx: 0xAC03020000000000 Switch from pause to acquisition mode?<br />
-Tx: 0xAC03030000000000 Probably changes to pause mode?<br />
+Tx: 0xAC03030000000000 Display start cycling on the head uni<br />
 '''Initialise cycling session: '''<br />
 Tx: 0xDC01050700500000 Countdown???<br />
 Tx: 0xDC02009900000000<br />
@@ -27,10 +27,10 @@ If ZZ = FF then: SLOPE = XX/10.0 - 255<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
 '''Mode data sent from the head unit: '''<br />
 Rx: 00AD01000a00000a02 Computer Idle, not connected to PC (mode 0x00)<br />
-Rx: 00AD01040a00000a02 Connected to PC (mode 0x40)<br />
-Rx: 00AD01010a00000a02 Pre cycling? (mode 0x10)<br />
-Rx: 00AD01020a00000a02 Data acquisition (mode 0x20)<br />
-Rx: 00AD01030a00000a02 Paused (mode 0x30)<br />
+Rx: 00AD01040a00000a02 Connected to PC (mode 4)<br />
+Rx: 00AD01010a00000a02 Pre cycling? (mode 1)<br />
+Rx: 00AD01020a00000a02 Data acquisition (mode 2)<br />
+Rx: 00AD01030a00000a02 Paused (mode 3)<br />
 '''Data sent when in mode 0x20:'''<br />
 Rx: 0xDD01SSSSPPPPCCUU S = Speed (kmph) * 10, Power (W), C = Cadence (RPM)<br />
 Rx: 0xDD02DDDDDDDDHHUU D = Distance (m), H = Heart Rate (bpm)<br />
