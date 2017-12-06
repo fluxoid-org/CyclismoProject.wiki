@@ -7,10 +7,14 @@ Main PCB top view (picture needs improving). You can see the NRF wireless chip i
 The flywheel
 
 [[File:IMG_20121026_115656.jpg|500px|fig:IMG_20121026_115656.jpg]]<br />
+Fan to cool the heat sink into which the power generated from the alternator is dumped.
+
 [[File:IMG_20121026_115611.jpg|500px|fig:IMG_20121026_115611.jpg]]<br />
 Looks like a permanent magnet 3 phase alternator. No labelling, looks like it might be custom designed?
 
 [[File:IMG_20121026_115128.jpg|500px|fig:IMG_20121026_115128.jpg]]<br />
+Magnetic rotor
+
 [[File:IMG_20121026_115052.jpg|500px|fig:IMG_20121026_115052.jpg]]<br />
 
 
