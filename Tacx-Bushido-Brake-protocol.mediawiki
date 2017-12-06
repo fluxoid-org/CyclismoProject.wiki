@@ -1,8 +1,27 @@
-'''Key:'''
+Data packets sent from brake to head unit:<br />
+'''0x01AAAABBBBCCCC00<br />
+'''
 
-Tx = Transmitted from PC<br />
-Rx = Received from Bushido head unit<br />
-'''Sent prior to PC connection in sequence not required for data acquisition'''<br />
-Tx: 0xAC02000000000000<br />
+AAAA = ?<br />
+BBBB = ?<br />
+CCCC = ?<br />
+NOTES: Are these left / right, averaged/corrected power output?
+
+'''0x0400DDEEEEFFFF00<br />
+'''
+
+DD = Cadence?<br />
+EEEE = ?<br />
+FFFF = ?<br />
+'''0x02GGGGHHII000000<br />
+'''
+
+GGGG = ?<br />
+HH = Brake voltage?<br />
+II = Pedalling force balance?<br />
+'''0x08000000LL000000<br />
+'''
+
+LL = Some sort of counter, seems to wrap at 255? Resets when pedalling stopped?<br />
 
 
