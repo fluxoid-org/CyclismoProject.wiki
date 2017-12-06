@@ -1,0 +1,54 @@
+# Startup
+# &gt; 00ac02000000000000 sent until:
+# &gt; 00ac01000000000000 1 randomly
+# &gt; 00ac02000000000000 sent until:
+
+# &lt; 00ad02000500040102 then
+# &gt; 00ac12000000000000
+# &gt; 00ac11000000000000 preconfig computer?
+# &lt; 00ad02000500040102 then starts connect....
+
+# Initit comms:
+
+# 00ac03040000000000 INIT CONN
+# 00ac03010000000000 PRE CYCLING?
+# 00ac03020000000000 Switch from pause to acquisition
+# 00ac03030000000000 NOT OBSERVED BUT PROBABLY PAUSES
+
+# Control
+
+# 00dc01050700500000 Countdown??? Set just before below multiple times....
+# 00dc0a000000000000 Seen only ONCE then....
+# 00dc010000004d0000 NO SLOPE
+# 00dc0100ZZXX4d0000 XX = SLOPE * 10, If ZZ = FF then: SLOPE * 10.0 - 255
+
+# 00dc02009900000000 Appears when monitoring...always the same
+
+# Computer
+
+# 00ad01000a00000a02 IDLE
+# 00ad01040a00000a02 CONNECTED
+# 00ad01010a00000a02 PRE CYCLING?
+# 00ad01020a00000a02 Normal acquisition of data
+# 00ad01030a00000a02 Paused
+
+# Computer data
+
+# 00dd01
+# 00dd02
+# 00dd03
+
+# Buttons
+
+# 00dd10c40000000000 &lt;&lt;WTF????????
+# 00dd10840000000000 &lt;&lt; WTF??
+# 00dd10040000000000 Down?
+# 00dd10020000000000 Up?
+
+# Packets seen in PythonAnt
+# &gt; 00ac12000000000000
+# &lt; 00ad12000000000000
+
+# &gt; 00ad11090000000000
+# &lt; 00ad11090000000000
+
