@@ -8,5 +8,7 @@ Device type: 0xd3<br />
 Message period: 4096 (8.00Hz)<br />
 Frequency: 60 (2460mhz)<br />
 Device type: 0xd5<br />
+Updates:
 
+They seem to have changed the device type to 0×55 and 0×53 for the interface and brake respectively (no pairing flag anymore). The device # seems to be the last 4 digits of the respective devices serial number. Don’t forget you can use wildcards (zeros) for device type/ device # though.
 
