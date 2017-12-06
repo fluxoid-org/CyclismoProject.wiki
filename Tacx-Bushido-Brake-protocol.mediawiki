@@ -25,3 +25,7 @@ II = Pedalling force balance?<br />
 LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
 
 
+'''injector rules '''
+
+[0x02],['*','*','*',65,'*','*','*','*']) - hr = 65
+
