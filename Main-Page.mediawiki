@@ -2,6 +2,10 @@
 
 [[Tacx_Bushido|Tacx Bushido]]
 
+[[Tacx_Genius|Tacx Genius]]
+
+[[Tacx_Vortex|Tacx Vortex]]
+
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
 == Getting started ==
