@@ -32,18 +32,18 @@ MM = Brake temperature? Injecting 255 doesn't create over temp???<br />
 NN = Injecting:<br />
 
 
-* 0, 7 &gt;&gt; Normal operation<br />
+* 0, 1, 2, 6, 7 &gt; Normal operation<br />
 
-* 5 &gt;&gt; Temperature too hot, STOP, 1.3<br />
+* 3, 4, 5 &gt; Temperature too hot, STOP, 1.3<br />
 
-* 9, 10, 11, 15 &gt;&gt; Overvoltage STOP! 3.1<br />
+* 8, 9, 10, 11, 15, 30, 40 &gt; Overvoltage STOP! 3.1<br />
 
-* 16, 17, 19, 20 &gt;&gt; Current limited brake 2.1<br />
+* 16, 17, 19, 20, 21, &gt; Current limited brake 2.1<br />
 
 * 255 &gt;&gt; Speed warning 4.1<br />
 
 
-* = Verified with packet manipulation<br />
+'*' = Verified with packet manipulation<br />
 
 
 == Injector rules ==
