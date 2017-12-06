@@ -27,10 +27,12 @@ LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...
 
 * = Verified with packet manipulation
 
-'''injector rules '''
+'''Injector rules '''
 
-format<br />
-matcher : injection ('*' is a wildcard to either leave alone or match all)
+'''format<br />
+''' matcher : injection ('*' is a wildcard to either leave alone or match all)
+
+'''rules'''
 
 ([0x02],['*','*','*',65,'*','*','*','*']) - cadence = 65
 
