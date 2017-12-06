@@ -43,8 +43,9 @@ Rx: 0xAD01020a00000a02 Data acquisition (mode 2)<br />
 Rx: 0xAD01030a00000a02 Paused (mode 3)<br />
 NOTE: It has also been reported from a different head unit that the following is sent:
 
-Rx: 0xad0103xc000001e9 Rx: 0xad0100xc000001e9 Rx: 0xad0104xc000001e9
-
+Rx: 0xad0103xc000001e9 Paused<br />
+Rx: 0xad0100xc000001e9 Computer idle<br />
+Rx: 0xad0104xc000001e9 Connected to PC<br />
 The meaning of bytes 4-8 appear is currently unknown.
 
 '''Data sent when in mode 0x20:'''<br />
