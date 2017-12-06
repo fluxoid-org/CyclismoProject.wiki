@@ -2,6 +2,8 @@
 
 [[Tacx_Products|Tacx Products]]
 
+[[Tanita_scales|Tanita scales]]
+
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
 == Getting started ==
