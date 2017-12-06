@@ -16,7 +16,7 @@ Tx: 0xAC03030000000000 Pause and display &quot;start cycling&quot; on the head u
 '''Terminate PC connection: '''<br />
 Tx: 0xAC03000000000000 Terminate PC connection (mode 0)<br />
 '''Initialise cycling session: '''<br />
-Tx: 0xDC01050700500000 Sent in slope / distance, slope / time, distance / watts but not required?<br />
+Tx: 0xDC01050700500000 Sent in slope / distance, slope / time, distance / watts and distance / heart rate modes but not required?<br />
 Tx: 0xDC02009900000000<br />
 '''Slope / time, slope distance mode:'''<br />
 Tx: 0xDC0A000000000000 Start slope / time course? (Seen only once)<br />
@@ -30,8 +30,7 @@ If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
 '''Distance / power, distance / heart rate mode:'''<br />
 Tx: 0xDC0101PPPP500000<br />
 PPPP = Target power (10-990W)<br />
-NOTE: Constant heart rate mode sends the same packets as constant power mode. Calculation to achieve a constant heart rate must be done in the PC software, even though the head unit can also do it.
-
+NOTE: Constant heart rate mode sends the same packets as constant power mode. Calculation to achieve a constant heart rate must be done in the PC software, even though the head unit can also do it.<br />
 '''During cycling session: '''<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
 '''Mode data sent from the head unit: '''<br />
