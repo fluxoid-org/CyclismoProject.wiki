@@ -13,6 +13,10 @@ Tx: 0xAC03040000000000 Initialise PC connection (mode 4)<br />
 Tx: 0xAC03010000000000 Paused on data screen with no message?<br />
 Tx: 0xAC03020000000000 Switch from pause to acquisition (mode 2)<br />
 Tx: 0xAC03030000000000 Pause and display &quot;start cycling&quot; on the head unit (mode 3)<br />
+
+
+'''Terminate PC connection: '''<br />
+Tx: 0xAC03000000000000 Untested<br />
 '''Initialise cycling session: '''<br />
 Tx: 0xDC01050700500000 Countdown???<br />
 Tx: 0xDC02009900000000<br />
