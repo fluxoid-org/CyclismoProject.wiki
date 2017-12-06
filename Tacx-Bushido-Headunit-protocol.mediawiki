@@ -2,16 +2,16 @@
 
 Tx = Transmitted from PC<br />
 Rx = Received from Bushido head unit<br />
-'''Sent prior to PC connection (sequence), not sure what these do: '''<br />
+'''Sent prior to PC connection in sequence not required for data acquisition'''<br />
 Tx: 0xAC02000000000000 Doesn't seem to do anything?<br />
 Rx: 0xAD02000500040102 In response to above<br />
 Tx: 0xAC12000000000000 Doesn't seem to do anything??<br />
-Rx: 00AD12000000000000<br />
-Tx: 0xAC11000000000000 Appears to preconfigure the configure Bushido headunit??<br />
-Rx: 0xAD11 ???<br />
+Rx: 00AD12000000000000 In response to above<br />
+Tx: 0xAC11000000000000 Doesn't seem to do anything?<br />
 '''Initialise PC connection: '''<br />
 Tx: 0xAC03040000000000 Initialise PC connection (mode 4)<br />
-Tx: 0xAC03010000000000 Doesn't seem to do anything? What is this mode? Tx: 0xAC03020000000000 Switch from pause to acquisition (mode 2)<br />
+Tx: 0xAC03010000000000 Doesn't seem to do anything? What is this mode?<br />
+Tx: 0xAC03020000000000 Switch from pause to acquisition (mode 2)<br />
 Tx: 0xAC03030000000000 Pause and display &quot;start cycling&quot; on the head unit (mode 3)<br />
 '''Initialise cycling session: '''<br />
 Tx: 0xDC01050700500000 Countdown???<br />
