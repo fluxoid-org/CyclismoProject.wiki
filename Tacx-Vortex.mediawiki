@@ -3,5 +3,10 @@
 Message period: 4096 (8.00Hz)<br />
 Frequency: 72 (2472mhz)<br />
 Device type: 0x3d<br />
+'''Steering computer'''
+
+Message period: 3840 (8.53Hz)<br />
+Frequency: 78 (2478mhz)<br />
+Device type: 0x3e<br />
 
 
