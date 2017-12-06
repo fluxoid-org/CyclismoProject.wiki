@@ -27,5 +27,5 @@ LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...
 
 '''injector rules '''
 
-[0x02],['*','*','*',65,'*','*','*','*']) - hr = 65
+[0x02],['*','*','*',65,'*','*','*','*']) - cadence = 65
 
