@@ -25,10 +25,10 @@ Tx: 0xDC0100ZZXX4d0000 Set slope on the brake<br />
 '''Slope settings: '''<br />
 If ZZ = 00 then: SLOPE = XX/10<br />
 If ZZ = FF then: SLOPE = (XX-256)/10 (Not 255!)<br />
-'''Distance / power mode:'''<br />
-Tx: 0xDC0101PPPP500000
-
-PPPP = Target power (10-990W)
+'''Distance / power, distance / heart rate mode:'''<br />
+Tx: 0xDC0101PPPP500000<br />
+PPPP = Target power (10-990W)<br />
+NOTE: Constant heart rate mode sends the same packets as constant power mode. Calculation to achieve a constant heart rate must be done in the PC software, even though the head unit can also do it.
 
 '''During cycling session: '''<br />
 Tx: 0xDC02009900000000 Appears when monitoring...always the same<br />
