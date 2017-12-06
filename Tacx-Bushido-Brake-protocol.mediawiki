@@ -38,7 +38,7 @@ Injecting 255 for all packets has no obvious effect on computer
 '''0x02 GG GG HH II 00 00 00<br />
 '''
 
-GGGG = Unknown* Doesn't affect OSD<br />
+GGGG = Doesn't affect OSD normally, but does affect speed in calibration: Speed! kmph*10 *<br />
 HH = Cadence*<br />
 II = Pedalling force balance* (Range 0-100)<br />
 '''0x08 00 LL LL LL 00 00 00<br />
