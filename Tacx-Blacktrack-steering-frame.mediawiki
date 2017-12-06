@@ -1,4 +1,7 @@
 '''ant parameters'''
 
-Message period: 2048 (16.00Hz) Frequency: 60 (2460mhz) Device type: 0xd4
+Message period: 2048 (16.00Hz)<br />
+Frequency: 60 (2460mhz)<br />
+Device type: 0xd4<br />
+
 
