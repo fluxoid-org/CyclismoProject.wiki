@@ -1,7 +1,7 @@
 == Brake data ==
 
 Data packets sent from brake to head unit:<br />
-'''0x01AAAABBBBCCCC00<br />
+'''0x01 AA AA BB BB CC CC 00<br />
 '''
 
 AAAA = Not affected by manipulating B, L/R force?*<br />
@@ -9,19 +9,19 @@ BBBB = POWER*<br />
 CCCC = Not affected by manipulating B, L/R force?*<br />
 NOTES: Are these left / right, averaged/corrected power output?
 
-'''0x0400DDEEEEFFFF00<br />
+'''0x04 00 DD EE EE FF FF 00<br />
 '''
 
 DD = Cadence? Replaced with 100 in log 7, no difference observed, possibly low power<br />
 EEEE = ?<br />
 FFFF = ?<br />
-'''0x02GGGGHHII000000<br />
+'''0x02 GG GG HH II 00 00 00<br />
 '''
 
 GGGG = Unknown* Doesn't affect OSD<br />
 HH = Cadence*<br />
 II = Pedalling force balance* (Range 0-100)<br />
-'''0x0800LLLLLL000000<br />
+'''0x08 00 LL LL LL 00 00 00<br />
 '''
 
 LLLLLL = Some sort of counter, resets when pedalling stopped, could be longer...<br />
