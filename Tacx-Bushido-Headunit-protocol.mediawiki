@@ -46,7 +46,7 @@ NOTE: It has also been reported from a different head unit that the following is
 Rx: 0xad0103xc000001e9 Paused<br />
 Rx: 0xad0100xc000001e9 Computer idle<br />
 Rx: 0xad0104xc000001e9 Connected to PC<br />
-The meaning of bytes 4-8 appear is currently unknown.
+The meaning of bytes 4-8 appear is currently unknown. Could they be a device specific signature?
 
 '''Data sent when in mode 0x20:'''<br />
 Rx: 0xDD01SSSSPPPPCCUU S = Speed (kmph) * 10, Power (W), C = Cadence (RPM)<br />
