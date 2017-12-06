@@ -1,0 +1,44 @@
+'''Tanita bc-1000'''
+
+<code>   /*</code><br />
+<code>    * See ANT+ data sheet for explanation</code><br />
+<code>    */</code><br />
+<code>   private static final int SCALES_CHANNEL_PERIOD = 8192;</code>
+
+<code>   /*</code><br />
+<code>    * See ANT+ data sheet for explanation</code><br />
+<code>    */</code><br />
+<code>   private static final int ANTPLUS_CHANNEL_FREQ = 57;</code>
+
+<code>   /*</code><br />
+<code>    * This should match the device you are connecting with. Some devices are</code><br />
+<code>    * put into pairing mode (which sets this bit).</code><br />
+<code>    * </code><br />
+<code>    * Note: Many ANT+ sport devices do not set this bit (eg. HRM strap).</code><br />
+<code>    * </code><br />
+<code>    * See ANT+ docs.</code><br />
+<code>    */</code><br />
+<code>   private static final boolean SCALES_PAIRING_FLAG = false;</code>
+
+<code>   /*</code><br />
+<code>    * Should match device transmission id (0-255). Special rules apply for</code><br />
+<code>    * shared channels. See ANT+ protocol.</code><br />
+<code>    * </code><br />
+<code>    * 0: wildcard, matches any value (slave only)</code><br />
+<code>    */</code><br />
+<code>   private static final int SCALES_TRANSMISSION_TYPE = 0;</code>
+
+<code>   /*</code><br />
+<code>    * device type for ANT+ heart rate monitor</code><br />
+<code>    */</code><br />
+<code>   private static final int SCALES_DEVICE_TYPE = 119;</code>
+
+<code>   /*</code><br />
+<code>    * You should make a note of the device id and use it in preference to the</code><br />
+<code>    * wild card to pair to a specific device.</code><br />
+<code>    * </code><br />
+<code>    * 0: wild card, matches all device ids any other number: match specific</code><br />
+<code>    * device id</code><br />
+<code>    */</code><br />
+<code>   private static final int SCALES_DEVICE_ID = 1;</code>
+
