@@ -98,6 +98,10 @@ matcher : injection ('*' is a wildcard to either leave alone or match all)
 
 [[File:stats.jpg|frame|none|alt=stats.jpg|caption stats.jpg]]
 
+== serial number ==
+
+The brake serial and manufacturer data, do not seem to be transmitted over the same ant channel. Corrupting all data packets from brake results in these still being correclty displayed. Possibly stored at some point?
+
 == calibration ==
 
 head unit:
