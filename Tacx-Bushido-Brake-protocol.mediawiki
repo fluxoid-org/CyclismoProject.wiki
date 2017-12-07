@@ -96,7 +96,7 @@ matcher : injection ('*' is a wildcard to either leave alone or match all)
 
 == Example Brake data ==
 
-[[File:static/bushido-brake-example-data.jpg|frame|none|alt=stats.jpg|caption stats.jpg]]
+[[static/bushido-brake-example-data.jpg]]
 
 == serial number ==
 
