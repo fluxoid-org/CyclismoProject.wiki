@@ -5,5 +5,3 @@
 [[Tacx-Bushido-Brake-protocol|Tacx Bushido Brake protocol]]
 
 [[Tacx-Bushido-Internal-Pictures|Tacx Bushido Internal Pictures]]
-
-[https://github.com/cowboy-coders Project source code (external link)]
