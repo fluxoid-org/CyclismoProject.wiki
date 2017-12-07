@@ -1,8 +1,8 @@
-[[Tacx_Bushido|Tacx Bushido]]
+[[Tacx-Bushido|Tacx Bushido]]
 
-[[Tacx_Genius|Tacx Genius]]
+[[Tacx-Genius|Tacx Genius]]
 
-[[Tacx_Vortex|Tacx Vortex]]
+[[Tacx-Vortex|Tacx Vortex]]
 
-[[Tacx_Blacktrack_steering_frame|Tacx Blacktrack steering frame]]
+[[Tacx-Blacktrack-steering-frame|Tacx Blacktrack steering frame]]
 
