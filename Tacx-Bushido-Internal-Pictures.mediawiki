@@ -1,20 +1,19 @@
 Side shot of the main brake PCB. I didn't want to remove this due to all the thermal coupling underneath. Note the thermistor.
 
-[[File:IMG_20121026_120011.jpg|500px|fig:IMG_20121026_120011.jpg]]<br />
+[[static/IMG_20121026_120011.jpg]]<br />
 Main PCB top view (picture needs improving). You can see the NRF wireless chip in the top right corner. The MCU is an NXP LPC2364FBD100 (ARM7 / 128 kB flash). You can see an EEPROM to the right of it, possibly used for storing calibration data and the device serial number?
 
-[[File:IMG_20121026_115800.jpg|500px|fig:IMG_20121026_115800.jpg]]<br />
+[[static/IMG_20121026_115800.jpg]]<br />
 The flywheel
 
-[[File:IMG_20121026_115656.jpg|500px|fig:IMG_20121026_115656.jpg]]<br />
+[[static/IMG_20121026_115656.jpg]]<br />
 Fan to cool the heat sink into which the power generated from the alternator is dumped.
 
-[[File:IMG_20121026_115611.jpg|500px|fig:IMG_20121026_115611.jpg]]<br />
+[[static/IMG_20121026_115611.jpg]]<br />
 Looks like a permanent magnet 3 phase alternator. No labelling, looks like it might be custom designed? Probably not too different to something off a small wind turbine except this would spin a lot faster.
 
-[[File:IMG_20121026_115128.jpg|500px|fig:IMG_20121026_115128.jpg]]<br />
+[[static/IMG_20121026_115128.jpg]]<br />
 Magnetic rotor and the rear bearing which is supported by a plastic cover.
 
-[[File:IMG_20121026_115052.jpg|500px|fig:IMG_20121026_115052.jpg]]<br />
-
+[[static/IMG_20121026_115052.jpg]]<br />
 
